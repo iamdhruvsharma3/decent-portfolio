@@ -68,8 +68,8 @@ export function HeroSection() {
               <TimeDisplay />
               <div className="flex items-center justify-end gap-1 mt-1">
                 <MapPin className="h-3 w-3" />
-                <span className="hidden xs:inline">New Delhi, India</span>
-                <span className="xs:hidden">Delhi</span>
+                <span className="hidden xs:inline">Cars24, Gurugram, India</span>
+                <span className="xs:hidden">Gurugram</span>
               </div>
             </div>
           </div>
@@ -80,16 +80,16 @@ export function HeroSection() {
             </h1>
 
             <p className="text-base xs:text-lg sm:text-xl lg:text-2xl text-muted-foreground leading-relaxed max-w-2xl">
-              A Frontend Developer with a year of experience building interfaces
+              A Frontend Developer with 2 years of experience, currently SDE I (Frontend) at Cars24, building interfaces
               that don&apos;t just work, they
               <span className="text-foreground font-medium"> perform</span>.
             </p>
           </div>
 
           <p className="text-sm xs:text-base sm:text-lg lg:text-xl text-muted-foreground leading-relaxed max-w-xl">
-            When I&apos;m not crafting pixel-perfect UIs, I&apos;m usually
-            exploring new frameworks, contributing to open source, or perfecting
-            my coffee brewing technique.
+            At Cars24 I work across React, Next.js, TypeScript and React
+            Native, from auth migration across 20+ panels to a config-driven
+            UI framework and micro-frontends at scale.
           </p>
 
           <div className="flex gap-3 sm:gap-4 flex-col xs:flex-row">
@@ -122,7 +122,7 @@ export function HeroSection() {
             <TimeDisplay />
             <div className="flex items-center justify-end gap-1 mt-1">
               <MapPin className="h-3 w-3" />
-              New Delhi, India
+              Cars24, Gurugram, India
             </div>
           </div>
 

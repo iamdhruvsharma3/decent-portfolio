@@ -36,28 +36,19 @@ export function SkillsSection() {
 
   const sideProjects = [
     {
-      type: "WEB APP",
-      title: "NexusFlow",
-      description:
-        "Admin dashboard with real-time API integrations, data visualization, and ETL pipeline execution. Improved reporting efficiency by 30%.",
-      status: "Live",
-      linkText: "Coming Soon",
-      url: null,
-    },
-    {
       type: "AI APP",
-      title: "MixGenius",
+      title: "PrepForge",
       description:
-        "Upload-based AI music mixing and mastering app with real-time feedback. Designed scalable frontend with React Hooks and Redux.",
+        "AI-powered interview practice platform built as a TypeScript monorepo: Next.js web app, Express API, Expo mobile shell, and shared packages for AI orchestration, auth, design tokens and typed contracts.",
       status: "In Progress",
-      linkText: "Coming Soon",
-      url: null,
+      linkText: "View on GitHub",
+      url: "https://github.com/iamdhruvsharma3/PrepForge",
     },
     {
-      type: "AI TOOL",
-      title: "Zerion",
+      type: "WEB APP",
+      title: "FlowMind",
       description:
-        "AI-powered web performance monitoring tool inspired by DebugBear. Tracks site speed, analyzes core vitals, and suggests intelligent optimizations using machine learning.",
+        "Personal project exploring flow-based thinking and workflow tooling for developers, built with React and TypeScript.",
       status: "In Progress",
       linkText: "Coming Soon",
       url: null,
@@ -69,7 +60,7 @@ export function SkillsSection() {
         "A set of beginner-friendly React components including pagination, typeahead, datagrid, and stopwatch. Focused on reusability, accessibility, and clean code for learning and production use.",
       status: "Active",
       linkText: "View on GitHub",
-      url: "https://github.com/iamdhruvsharma3?tab=repositories", // Replace with your actual GitHub repo URL
+      url: "https://github.com/iamdhruvsharma3?tab=repositories",
     },
   ];
 
@@ -162,9 +153,10 @@ export function SkillsSection() {
                 Frontend
               </h4>
               <div className="space-y-2 text-sm">
-                <div>React Ecosystem (React, Next.js, Remix)</div>
+                <div>React Ecosystem (React, Next.js, React Native)</div>
                 <div>State Management (Zustand, Redux, React Hooks)</div>
                 <div>Styling (Tailwind, Styled Components, CSS-in-JS)</div>
+                <div>Micro-frontends (NX, Module Federation) & Design Systems</div>
                 <div>Responsive Design & Cross-Browser Compatibility</div>
               </div>
             </div>

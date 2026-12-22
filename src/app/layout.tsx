@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Dhruv Sharma - Frontend Developer",
   description:
-    "Frontend Developer with 5 years of experience building performant, user-centric web applications using React, Next.js, and modern technologies.",
+    "Frontend Developer with 2 years of experience, SDE I (Frontend) at Cars24. Building performant web and mobile interfaces with React, Next.js, TypeScript and React Native.",
   keywords: [
     "Frontend Developer",
     "React",
@@ -28,6 +28,9 @@ export const metadata: Metadata = {
     "TypeScript",
     "Web Development",
     "UI/UX",
+    "React Native",
+    "Cars24",
+    "Micro-frontends",
   ],
   authors: [{ name: "Dhruv Sharma" }],
   creator: "Dhruv Sharma",
@@ -37,14 +40,14 @@ export const metadata: Metadata = {
     url: "https://dhruvsharma.vercel.app/",
     title: "Dhruv Sharma - Frontend Developer",
     description:
-      "Frontend Developer specializing in React, Next.js, and performance optimization.",
+      "SDE I (Frontend) at Cars24. React, Next.js, TypeScript and React Native, with 2 years of experience building interfaces that perform.",
     siteName: "Dhruv Sharma Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Dhruv Sharma - Frontend Developer",
     description:
-      "Frontend Developer specializing in React, Next.js, and performance optimization.",
+      "SDE I (Frontend) at Cars24. React, Next.js, TypeScript and React Native, with 2 years of experience building interfaces that perform.",
     creator: "@ursdhruvsharma",
   },
 };
