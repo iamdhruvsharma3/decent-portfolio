@@ -26,7 +26,7 @@ import {
 
 export function ExperienceSection() {
   const companies = [
-    { name: "Cars24", period: "Jan 2025 - Present", title: "SDE-1" },
+    { name: "Cars24", period: "Jan 2025 - Present", title: "SDE I (Frontend)" },
     {
       name: "Innobyte Services",
       period: "Sept 2024 - Nov 2024",
@@ -37,6 +37,16 @@ export function ExperienceSection() {
       period: "July 2023 - Aug 2023",
       title: "FullStack Web Developer Intern",
     },
+  ];
+
+
+  const cars24Highlights = [
+    "Led auth migration across 20+ panels from Okta/Descope to an in-house UMS with IndexedDB, spanning India, UAE and Australia.",
+    "Built a config-driven UI framework that eliminated about 50 QC headcount of overhead and cut panel development time by 40%.",
+    "Shipped a React Flow workflow builder that cut the inspection cycle from 1.5 hours to 15 minutes (87% faster).",
+    "Autopilot, Chauferly and Bharat RTO tooling cut manual overhead by 30-35%.",
+    "Built a custom MCP server that cut engineer onboarding time by 40% across 5+ engineers.",
+    "Moved 15+ micro-frontends into NX with Module Federation: page load up 25%, UI responsiveness up 30%, on the Lego design system.",
   ];
 
   const technologyLogos: LogoItem[] = [
@@ -246,6 +256,24 @@ export function ExperienceSection() {
               </Badge>
             </div>
           ))}
+        </div>
+
+
+        {/* Cars24 impact */}
+        <div className="pt-4 space-y-6 text-left">
+          <h3 className="text-lg font-medium text-muted-foreground text-center">
+            Impact at Cars24
+          </h3>
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4 max-w-4xl mx-auto">
+            {cars24Highlights.map((highlight) => (
+              <li
+                key={highlight}
+                className="text-sm md:text-base text-muted-foreground leading-relaxed flex gap-2">
+                <span className="text-foreground shrink-0">•</span>
+                <span>{highlight}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Tech Stack */}

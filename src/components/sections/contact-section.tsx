@@ -157,9 +157,9 @@ export function ContactSection() {
 
         {/* Footer Info */}
         <div className="pt-16 space-y-4 text-sm text-muted-foreground">
-          <div>Currently based in New Delhi, India</div>
+          <div>Currently at Cars24, Gurugram, India</div>
           <div>
-            Available for freelance projects and full-time opportunities
+            Open to remote roles and relocation across India, UAE, Europe and the US
           </div>
           <div className="text-xs">
             Built with Next.js 15, Tailwind CSS, and shadcn/ui
