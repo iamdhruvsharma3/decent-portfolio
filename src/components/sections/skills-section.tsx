@@ -48,7 +48,7 @@ export function SkillsSection() {
       type: "WEB APP",
       title: "FlowMind",
       description:
-        "Personal project exploring flow-based thinking and workflow tooling for developers, built with React and TypeScript.",
+        "Visual workflow automation for non-technical users: a DAG execution engine with BullMQ and Redis job queues, Claude API structured output for AI decision nodes, and human-in-the-loop escalation over WebSocket. Built with React Flow, Node.js and TypeScript.",
       status: "In Progress",
       linkText: "Coming Soon",
       url: null,
